@@ -1,0 +1,27 @@
+# Python environments/cache
+**/.venv/
+**/__pycache__/
+*.py[cod]
+
+# Frontend dependencies/build output
+**/node_modules/
+**/.next/
+**/.vercel/
+
+# Secrets; keep example templates
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Local database, uploads and logs
+backend/data/
+backend/logs/
+*.sqlite
+*.sqlite3
+*.db
+**/uploads/
+**/temp/
+
+# Review this dataset before sharing
+aiml/data/

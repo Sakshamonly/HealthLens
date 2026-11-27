@@ -1,0 +1,11 @@
+.git
+.venv
+**/.venv
+**/__pycache__
+**/*.py[cod]
+frontend/node_modules
+frontend/.next
+frontend/out
+aiml/data
+**/.env
+**/.env.*
